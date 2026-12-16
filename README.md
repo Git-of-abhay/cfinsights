@@ -2,6 +2,10 @@
 
 CFInsights is open source under the [MIT License](LICENSE), released by its creator Abhay (Git-of-abhay). Stars, bug reports, and contributions are welcome—see [CONTRIBUTING.md](CONTRIBUTING.md).
 
+## History
+
+CF Insights was originally built and deployed through an organisation GitHub account that I (Abhay) no longer have access to. This repository is now the home of the project. It holds a copy of the deployed, compiled site, not the original source. The original site is still live at https://cfinsights.netlify.app and credits me as its maker.
+
 Bundled libraries retain their own licenses; see [THIRD_PARTY_NOTICES.md](THIRD_PARTY_NOTICES.md). The repository currently includes the deployed application bundle and readable enhancement modules. Restoring the original source/build pipeline and resolving the reviewed security findings remain outstanding; this licensing announcement is not security approval.
 
 Live site: https://git-of-abhay.github.io/cfinsights/
